@@ -1,0 +1,4 @@
+• Portfele Taproot: wklej deskryptor tr(…), aby śledzić portfel Taproot (bc1p) - jednokluczowy (Trezor, Sparrow, Bitcoin Core) albo multisig Tapscript (multi_a / sortedmulti_a).
+• Wkleiłeś deskryptor lub xpub w pole zpub? Bag doda deskryptor albo podpowie, jak opakować xpub.
+• Miniscript Taproot i MuSig2 nie są jeszcze obsługiwane; Bag o tym informuje i linkuje do głosowania.
+• iPhone: Sentinel Lite sprawdza od razu po włączeniu, a linia wykresu w widżecie jest lepiej widoczna.
