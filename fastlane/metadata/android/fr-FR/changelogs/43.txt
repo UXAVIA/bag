@@ -1,0 +1,4 @@
+• Taproot : collez un descripteur tr(…) pour suivre un portefeuille Taproot (bc1p), à clé unique (Trezor, Sparrow, Bitcoin Core) ou multisig Tapscript (multi_a / sortedmulti_a).
+• Descripteur ou xpub dans le champ zpub ? Bag ajoute le descripteur, ou explique comment l'envelopper.
+• Taproot miniscript et MuSig2 ne sont pas encore pris en charge ; Bag l'indique et renvoie vers un vote.
+• iPhone : Sentinel Lite fait sa première vérification dès son activation, et la courbe du widget se voit mieux.

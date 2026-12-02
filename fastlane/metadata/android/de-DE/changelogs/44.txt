@@ -1,0 +1,1 @@
+• Android-Widget: Nach einem Wechsel des Zeitraums mit Tor oder Proxy erscheint der neue Chart jetzt sofort statt erst nach der nächsten Aktualisierung.

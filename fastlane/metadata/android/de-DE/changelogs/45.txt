@@ -1,0 +1,3 @@
+• Adress-Wallets (Pro): Füge eine oder mehrere einfache Bitcoin-Adressen - ein Paper Wallet, eine physische Münze - in dasselbe Feld wie einen zpub ein, und Bag verfolgt sie neben deinen anderen Wallets.
+• Sentinel überwacht diese Adressen ebenfalls, damit du es erfährst, wenn sich ein Coin bewegt, den du für unberührt hieltest.
+• Funktioniert mit Legacy- (1…), P2SH- (3…), SegWit- (bc1q…) und Taproot-Adressen (bc1p…).

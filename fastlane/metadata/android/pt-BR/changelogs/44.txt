@@ -1,0 +1,1 @@
+• Widget do Android: ao mudar o período do gráfico com Tor ou proxy ativado, o novo gráfico aparece na hora, em vez de só na próxima atualização.
