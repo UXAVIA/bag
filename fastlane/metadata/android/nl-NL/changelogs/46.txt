@@ -1,0 +1,2 @@
+• Grafieken: als de prijsserver van Bag een verouderde grafiek stuurt, haalt de app de grafiek nu zelf bij de exchange op, zodat de 1D-, 7D- en 30D-grafieken altijd met de prijs meebewegen.
+• Health Check: Tor via een andere app levert nu ook de Tor-punten op, niet alleen de ingebouwde Tor van Bag.

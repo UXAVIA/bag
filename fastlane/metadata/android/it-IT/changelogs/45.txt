@@ -1,0 +1,3 @@
+• Wallet di indirizzi (Pro): incolla uno o più indirizzi Bitcoin semplici - un paper wallet, una moneta fisica - nello stesso campo di uno zpub, e Bag li segue insieme agli altri wallet.
+• Sentinel controlla anche questi indirizzi, così lo sai se una moneta che credevi intatta si muove.
+• Funziona con indirizzi legacy (1…), P2SH (3…), SegWit (bc1q…) e Taproot (bc1p…).

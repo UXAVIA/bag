@@ -1,0 +1,4 @@
+• Taprootウォレット：tr(…)ディスクリプタを貼り付けると、Taproot（bc1p）ウォレットを監視できます。単一鍵（Trezor、Sparrow、Bitcoin Core）またはTapscriptマルチシグ（multi_a / sortedmulti_a）に対応します。
+• zpub欄にディスクリプタやxpubを貼り付けた場合、Bagがディスクリプタを追加するか、xpubの包み方をご案内します。
+• Taprootのminiscript・MuSig2にはまだ対応していません。その旨をお知らせし、投票へのリンクを表示します。
+• iPhone：Sentinel Liteをオンにするとすぐに最初のチェックを行います。ウィジェットのチャート線も見やすくなりました。

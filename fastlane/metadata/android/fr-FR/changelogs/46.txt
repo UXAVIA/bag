@@ -1,0 +1,2 @@
+• Graphiques : si le serveur de prix de Bag envoie un graphique périmé, l'app récupère désormais le graphique directement auprès de la plateforme d'échange, pour que les graphiques 1D, 7D et 30D suivent toujours le prix.
+• Health Check : Tor fourni par une autre app rapporte désormais aussi les points Tor, pas seulement le Tor intégré de Bag.

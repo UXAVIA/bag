@@ -1,0 +1,1 @@
+• Widget Android : après un changement de période avec Tor ou un proxy activé, le nouveau graphique s'affiche tout de suite, sans attendre la prochaine actualisation.

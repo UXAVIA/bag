@@ -1,0 +1,2 @@
+• Gráficos: si el servidor de precios de Bag envía un gráfico desactualizado, la app ahora obtiene el gráfico directamente del exchange, así los gráficos de 1D, 7D y 30D siempre se mueven con el precio.
+• Health Check: Tor proporcionado por otra app ahora también suma los puntos de Tor, no solo el Tor integrado de Bag.

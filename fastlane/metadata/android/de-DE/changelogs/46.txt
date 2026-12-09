@@ -1,0 +1,2 @@
+• Charts: Wenn Bags Preisserver ein veraltetes Chart liefert, holt die App das Chart jetzt selbst von der Börse, damit sich die 1D-, 7D- und 30D-Charts immer mit dem Preis bewegen.
+• Health Check: Tor über eine andere App bringt jetzt ebenfalls die Tor-Punkte, nicht nur Bags eingebautes Tor.

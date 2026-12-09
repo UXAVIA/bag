@@ -1,0 +1,2 @@
+• Wykresy: jeśli serwer cen Bag wyśle nieaktualny wykres, aplikacja pobiera teraz wykres bezpośrednio z giełdy, więc wykresy 1D, 7D i 30D zawsze podążają za ceną.
+• Health Check: Tor zapewniany przez inną aplikację również daje teraz punkty za Tor, nie tylko wbudowany Tor w Bag.
