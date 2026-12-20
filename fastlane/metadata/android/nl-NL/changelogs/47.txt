@@ -1,0 +1,5 @@
+• Tor: als de ingebouwde Tor van Bag niet meer doorkomt, meldt de app dat nu en verbindt opnieuw, in plaats van verbonden te tonen.
+• Tor: de Tor-kaart meldt wanneer een VPN in de weg kan zitten (Android).
+• Sentinel toont geen controletijd meer als de explorer niet antwoordde.
+• De widget houdt zijn nieuwste prijs als je de app offline opent.
+• Het startscherm toont de datum als de prijzen niet van vandaag zijn.

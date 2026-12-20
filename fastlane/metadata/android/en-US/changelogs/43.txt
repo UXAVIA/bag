@@ -1,0 +1,4 @@
+• Taproot wallets: paste a tr(…) descriptor to watch a Taproot (bc1p) wallet - single-key (Trezor, Sparrow, Bitcoin Core) or Tapscript multisig (multi_a / sortedmulti_a).
+• Pasted a descriptor or an xpub into the zpub field? Bag adds the descriptor, or tells you how to wrap the xpub.
+• Taproot miniscript and MuSig2 aren't supported yet; Bag says so and links to a vote.
+• iPhone: Sentinel Lite runs its first check as soon as you turn it on, and the widget's chart line is easier to see.

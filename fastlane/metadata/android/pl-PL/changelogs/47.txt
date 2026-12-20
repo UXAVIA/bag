@@ -1,0 +1,5 @@
+• Tor: jeśli wbudowany Tor przestaje działać, aplikacja teraz to pokazuje i łączy się ponownie, zamiast wyświetlać go jako połączony.
+• Tor: karta Tor informuje, gdy VPN może przeszkadzać w połączeniu (Android).
+• Sentinel nie pokazuje już godziny sprawdzenia, gdy eksplorator nie odpowiedział.
+• Widżet zachowuje najnowszą cenę, gdy otwierasz aplikację offline.
+• Ekran główny pokazuje datę, gdy ceny nie są z dzisiaj.

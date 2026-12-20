@@ -1,0 +1,5 @@
+• Tor: Wenn das eingebaute Tor nicht mehr durchkommt, zeigt Bag das jetzt an und verbindet neu, statt es als verbunden anzuzeigen.
+• Tor: Die Tor-Karte weist darauf hin, wenn ein VPN im Weg sein könnte (Android).
+• Sentinel zeigt keine Prüfzeit mehr an, wenn der Explorer nicht geantwortet hat.
+• Das Widget behält seinen neuesten Preis, wenn du die App offline öffnest.
+• Der Startbildschirm zeigt das Datum, wenn die Preise nicht von heute sind.

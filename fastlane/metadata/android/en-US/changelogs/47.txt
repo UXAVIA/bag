@@ -1,0 +1,5 @@
+• Tor: if Bag's built-in Tor stops getting through, the app now says so and reconnects, instead of showing it as connected.
+• Tor: the Tor card tells you when a VPN may be in the way (Android).
+• Sentinel no longer shows a check time when the explorer did not answer.
+• The widget keeps its newest price when you open the app offline.
+• The home screen shows the date when prices are not from today.

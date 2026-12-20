@@ -1,0 +1,4 @@
+• Taproot-wallets: plak een tr(…)-descriptor om een Taproot-wallet (bc1p) te volgen - single-key (Trezor, Sparrow, Bitcoin Core) of Tapscript-multisig (multi_a / sortedmulti_a).
+• Descriptor of xpub in het zpub-veld? Bag voegt de descriptor toe, of vertelt je hoe je de xpub verpakt.
+• Taproot-miniscript en MuSig2 worden nog niet ondersteund; Bag zegt dat en linkt naar een stemming.
+• iPhone: Sentinel Lite controleert meteen nadat je het aanzet, en de grafieklijn van de widget is beter zichtbaar.
