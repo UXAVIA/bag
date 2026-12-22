@@ -1,0 +1,5 @@
+• Tor: se o Tor integrado do Bag parar de funcionar, o app agora avisa e reconecta, em vez de mostrá-lo como conectado.
+• Tor: o cartão do Tor avisa quando uma VPN pode estar atrapalhando (Android).
+• O Sentinel não mostra mais um horário de verificação quando o explorador não respondeu.
+• O widget mantém o preço mais recente quando você abre o app offline.
+• A tela inicial mostra a data quando os preços não são de hoje.

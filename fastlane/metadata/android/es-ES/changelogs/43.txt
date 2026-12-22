@@ -1,0 +1,4 @@
+• Carteras Taproot: pega un descriptor tr(…) para vigilar una cartera Taproot (bc1p), de clave única (Trezor, Sparrow, Bitcoin Core) o multisig Tapscript (multi_a / sortedmulti_a).
+• ¿Un descriptor o xpub en el campo zpub? Bag añade el descriptor o te explica cómo envolver el xpub.
+• Miniscript Taproot y MuSig2 aún no son compatibles; Bag lo dice y enlaza a una votación.
+• iPhone: Sentinel Lite hace su primera comprobación nada más activarlo, y la línea del gráfico del widget se ve mejor.

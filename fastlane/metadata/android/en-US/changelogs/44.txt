@@ -1,0 +1,1 @@
+• Android widget: after you change the chart's timeframe with Tor or a proxy on, the new chart now appears right away instead of after the next refresh.

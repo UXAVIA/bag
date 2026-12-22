@@ -1,0 +1,3 @@
+• Adreswallets (Pro): plak een of meer losse Bitcoin-adressen - een paper wallet, een fysieke coin - in hetzelfde veld als een zpub, en Bag volgt ze naast je andere wallets.
+• Sentinel bewaakt die adressen ook, zodat je het hoort als een coin die je onaangeroerd waande ooit beweegt.
+• Werkt met legacy- (1…), P2SH- (3…), SegWit- (bc1q…) en Taproot-adressen (bc1p…).

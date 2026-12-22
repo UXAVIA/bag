@@ -1,0 +1,1 @@
+• Widżet na Androidzie: po zmianie zakresu wykresu przy włączonym Torze lub proxy nowy wykres pojawia się od razu, a nie dopiero przy następnym odświeżeniu.

@@ -1,0 +1,3 @@
+• Portefeuilles d'adresses (Pro) : collez une ou plusieurs adresses Bitcoin simples - un paper wallet, une pièce physique - dans le même champ qu'un zpub, et Bag les suit avec vos autres portefeuilles.
+• Sentinel surveille aussi ces adresses : vous êtes prévenu si une pièce que vous croyiez intacte bouge un jour.
+• Compatible avec les adresses legacy (1…), P2SH (3…), SegWit (bc1q…) et Taproot (bc1p…).

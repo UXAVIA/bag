@@ -1,0 +1,2 @@
+• Sentinel działa teraz z eksploratorami bez tras mempool z Esplora. Niektóre własne serwery mempool (np. StartOS) odpowiadają tam „nie znaleziono”, więc Sentinel nigdy nie widział płatności przychodzących i pokazywał „Brak odpowiedzi od eksploratora”. Bag czyta teraz listę transakcji adresu.
+• Skan portfeli w Sentinelu nie zgłasza już kontroli, gdy kontrola mempoolu nie dostała odpowiedzi.

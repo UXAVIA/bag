@@ -1,0 +1,5 @@
+• Tor : si le Tor intégré de Bag ne passe plus, l'app le signale et se reconnecte, au lieu de l'afficher comme connecté.
+• Tor : la carte Tor vous prévient lorsqu'un VPN peut gêner la connexion (Android).
+• Sentinel n'affiche plus d'heure de vérification quand l'explorateur n'a pas répondu.
+• Le widget garde son prix le plus récent quand vous ouvrez l'app hors ligne.
+• L'écran d'accueil affiche la date quand les prix ne sont pas d'aujourd'hui.

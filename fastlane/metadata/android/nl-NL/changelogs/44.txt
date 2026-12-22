@@ -1,0 +1,1 @@
+• Android-widget: na het wijzigen van de periode met Tor of een proxy aan verschijnt de nieuwe grafiek nu meteen, in plaats van pas bij de volgende verversing.

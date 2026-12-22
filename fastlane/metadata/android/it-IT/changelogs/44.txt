@@ -1,0 +1,1 @@
+• Widget Android: dopo aver cambiato l'intervallo del grafico con Tor o un proxy attivo, il nuovo grafico compare subito invece che al prossimo aggiornamento.

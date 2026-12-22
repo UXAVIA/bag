@@ -1,0 +1,2 @@
+• Sentinel fonctionne désormais avec les explorateurs qui n'ont pas les routes mempool d'Esplora. Certains serveurs mempool auto-hébergés (StartOS, par exemple) répondent « introuvable » : Sentinel ne voyait donc jamais les paiements entrants et affichait « Pas de réponse de l'explorateur ». Bag lit maintenant la liste des transactions de l'adresse.
+• Le scan des portefeuilles de Sentinel n'annonce plus de vérification quand celle du mempool n'a reçu aucune réponse.

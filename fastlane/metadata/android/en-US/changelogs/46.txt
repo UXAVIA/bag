@@ -1,0 +1,2 @@
+• Charts: if Bag's price server sends an out-of-date chart, the app now fetches the chart from the exchange itself, so the 1D, 7D and 30D charts always move with the price.
+• Health check: Tor provided by another app now earns the Tor credit, not only Bag's built-in Tor.

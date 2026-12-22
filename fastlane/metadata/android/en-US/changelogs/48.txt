@@ -1,0 +1,2 @@
+• Sentinel now works with explorers that lack the mempool routes Esplora has. Some self-hosted mempool servers (StartOS, for one) answer "not found" there, so Sentinel never saw incoming payments and showed "No answer from the explorer". Bag now reads the address's transaction list instead.
+• Sentinel's wallet scan no longer reports a check when the mempool check got no answer.
